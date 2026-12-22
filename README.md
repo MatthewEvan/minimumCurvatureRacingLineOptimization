@@ -3,10 +3,12 @@ Source code for IF2123 Aljabar Linier dan Geometri paper titled Application of C
 
 ## How to run
 ```
+git clone https://github.com/TUMFTM/racetrack-database
 pip install -r requirements.txt
 python fig1.py   # Figure 1 only
-python exp.py    # All the experiments, resulting in results.json and .npz files
-python figs.py   # All the pictures in folder fig/ (run after exp.py finishes)
+python exp.py    # all experiments
+python figs.py   # all figures, run after exp.py
 ```
+Place the `racetrack-database` folder in the same directory as `raceline.py`.
 
 racetrack-database: circuit data owned by TUMFTM (LGPL-3.0), <https://github.com/TUMFTM/racetrack-database>
